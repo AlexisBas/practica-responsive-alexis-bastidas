@@ -559,3 +559,143 @@ section {
 }
 
 
+/* tablet: 768px a 1023px  */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    section {
+        padding: 70px 40px;
+    }
+    .titulo-seccion,
+    .descripcion-texto h2 {
+        font-size: 2.1rem;
+    }
+    .eslogan {
+        font-size: 1.15rem;
+    }
+    .descripcion-imagen img {
+        height: 360px;
+    }
+    .tarjeta {
+        width: calc(50% - 13px);
+    }
+    .contenedor-galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .item-grande {
+        grid-column: span 2;
+    }
+    .contenedor-testimonios {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .testimonio {
+        flex: 1 1 calc(50% - 20px);
+    }
+    .contenedor-contactos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .contacto-item {
+        width: calc(50% - 10px);
+    }
+}
+
+/* latop: 1024px   */
+@media screen and (min-width: 1024px) {
+    section {
+        padding: 90px 60px;
+    }
+    .titulo-seccion,
+    .descripcion-texto h2 {
+        font-size: 2.5rem;
+    }
+    .navegacion {
+        padding: 25px 60px;
+    }
+    .menu-icono {
+        display: none;
+    }
+    .menu {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        background-color: transparent;
+        padding: 0;
+        gap: 10px;
+    }
+    .menu a {
+        padding: 8px 16px;
+        border-radius: 20px;
+    }
+    .menu a:hover {
+        background-color: var(--color-2);
+        color: var(--color-4);
+    }
+    .eslogan {
+        font-size: 1.25rem;
+    }
+
+    .descripcion {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 60px;
+    }
+
+    .descripcion-imagen,
+    .descripcion-texto {
+        width: 50%;
+    }
+    .descripcion-imagen img {
+        height: 420px;
+    }
+
+    .descripcion-texto {
+        text-align: left;
+    }
+
+    /*  tarjetas por fila */
+    .contenedor-destinos {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+
+    .tarjeta {
+        width: 25%;
+    }
+
+    /* Galería */
+    .contenedor-galeria {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 240px 240px;
+    }
+
+    .galeria-item {
+        height: auto;
+    }
+
+    .item-grande {
+        grid-row: span 2;
+    }
+    .contenedor-testimonios {
+        flex-direction: row;
+    }
+
+    /* Contactos en una sola fila */
+    .contenedor-contactos {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: stretch;
+    }
+
+    .contacto-item {
+        width: 25%;
+    }
+   
+    .pie-contenido {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
