@@ -2,10 +2,238 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <!-- Meta viewport: indispensable para el diseño responsive -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Ruta Verde Ecuador: agencia de viajes y turismo. Tours a Galápagos, Amazonía, Andes y Costa.">
+    <title>Ruta Verde Ecuador | Agencia de viajes y turismo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
+
+    <header id="inicio" class="encabezado">
+        <nav class="navegacion">
+            <a href="#inicio" class="logo">Ruta<span>Verde</span></a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icono" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+            <ul class="menu">
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contactos">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="portada-contenido">
+            <p class="portada-etiqueta">Agencia de viajes y turismo</p>
+            <h1>Descubre Ecuador, un país, cuatro mundos</h1>
+            <p class="eslogan">Costa, Andes, Amazonía y Galápagos en experiencias diseñadas para ti.</p>
+            <a href="#destinos" class="boton boton-principal">Ver destinos</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="nosotros" class="descripcion">
+            <div class="descripcion-imagen">
+                <img src="imagenes/productos/nosotros.jpg" alt="Guía turístico acompañando a un grupo de viajeros en los Andes ecuatorianos">
+            </div>
+            <div class="descripcion-texto">
+                <h2>¿Quiénes somos?</h2>
+                <p>
+                    En <strong>Ruta Verde Ecuador</strong> organizamos viajes responsables desde 2015.
+                    Trabajamos con guías locales y comunidades para que conozcas los paisajes más
+                    impresionantes del país de forma segura, cómoda y respetuosa con la naturaleza.
+                </p>
+                <ul class="lista-beneficios">
+                    <li>Guías certificados y bilingües</li>
+                    <li>Transporte y alojamiento incluidos</li>
+                    <li>Turismo sostenible con comunidades locales</li>
+                </ul>
+                <a href="#contactos" class="boton boton-secundario">Más información</a>
+            </div>
+        </section>
+        <section id="destinos" class="destinos">
+            <h2 class="titulo-seccion">Nuestros paquetes turísticos</h2>
+            <p class="subtitulo-seccion">Elige tu próxima aventura. Precios por persona.</p>
+
+            <div class="contenedor-destinos">
+                <article class="tarjeta">
+                    <img src="imagenes/productos/galapagos.jpg" alt="Lobo marino descansando en una playa de las Islas Galápagos">
+                    <div class="tarjeta-cuerpo">
+                        <span class="tarjeta-region">Región Insular</span>
+                        <h3>Islas Galápagos</h3>
+                        <p>5 días y 4 noches recorriendo Santa Cruz e Isabela, con snorkel entre tortugas y lobos marinos.</p>
+                        <p class="precio">Desde <span>$1.250,00</span></p>
+                        <a href="#contactos" class="boton boton-tarjeta">Reservar</a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="imagenes/productos/banos.jpg" alt="Cascada del Pailón del Diablo rodeada de vegetación en Baños de Agua Santa">
+                    <div class="tarjeta-cuerpo">
+                        <span class="tarjeta-region">Región Sierra</span>
+                        <h3>Baños de Agua Santa</h3>
+                        <p>3 días de aventura: Pailón del Diablo, columpio del fin del mundo, canopy y aguas termales.</p>
+                        <p class="precio">Desde <span>$220,00</span></p>
+                        <a href="#contactos" class="boton boton-tarjeta">Reservar</a>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="imagenes/productos/quilotoa.jpg" alt="Laguna turquesa del cráter del volcán Quilotoa">
+                    <div class="tarjeta-cuerpo">
+                        <span class="tarjeta-region">Región Sierra</span>
+                        <h3>Laguna del Quilotoa</h3>
+                        <p>Full day desde Quito: caminata por el borde del cráter y visita a comunidades de Cotopaxi.</p>
+                        <p class="precio">Desde <span>$85,00</span></p>
+                        <a href="#contactos" class="boton boton-tarjeta">Reservar</a>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="imagenes/productos/amazonia.jpg" alt="Canoa navegando por un río de la Amazonía ecuatoriana">
+                    <div class="tarjeta-cuerpo">
+                        <span class="tarjeta-region">Región Amazónica</span>
+                        <h3>Amazonía – Cuyabeno</h3>
+                        <p>4 días en un lodge ecológico: navegación en canoa, caminatas nocturnas y observación de aves.</p>
+                        <p class="precio">Desde <span>$480,00</span></p>
+                        <a href="#contactos" class="boton boton-tarjeta">Reservar</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <h2 class="titulo-seccion">Galería de viajeros</h2>
+            <p class="subtitulo-seccion">Momentos reales de nuestros tours por Ecuador.</p>
+
+            <div class="contenedor-galeria">
+                <figure class="galeria-item item-grande">
+                    <img src="imagenes/galeria/galeria1.jpg" alt="Volcán Chimborazo cubierto de nieve">
+                    <figcaption>Chimborazo</figcaption>
+                </figure>
+                <figure class="galeria-item">
+                    <img src="imagenes/galeria/galeria2.jpg" alt="Playa de Montañita al atardecer">
+                    <figcaption>Montañita</figcaption>
+                </figure>
+                <figure class="galeria-item">
+                    <img src="imagenes/galeria/galeria3.jpg" alt="Centro histórico de Cuenca">
+                    <figcaption>Cuenca</figcaption>
+                </figure>
+                <figure class="galeria-item">
+                    <img src="imagenes/galeria/galeria4.jpg" alt="Mercado artesanal de Otavalo">
+                    <figcaption>Otavalo</figcaption>
+                </figure>
+                <figure class="galeria-item">
+                    <img src="imagenes/galeria/galeria5.jpg" alt="Bosque nublado de Mindo">
+                    <figcaption>Mindo</figcaption>
+                </figure>
+            </div>
+        </section>
+        <!--testimonios -->
+        <section id="testimonios" class="testimonios">
+            <h2 class="titulo-seccion">Lo que dicen nuestros viajeros</h2>
+
+            <div class="contenedor-testimonios">
+                <blockquote class="testimonio">
+                    <p>"El tour a Galápagos superó todo lo que imaginaba. Los guías conocían cada rincón de las islas."</p>
+                    <footer>
+                        <span class="testimonio-inicial">M</span>
+                        <div>
+                            <cite>María Fernanda</cite>
+                            <span class="estrellas">★★★★★</span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonio">
+                    <p>"Baños fue pura adrenalina. Todo estuvo organizado: transporte, hotel y actividades."</p>
+                    <footer>
+                        <span class="testimonio-inicial">C</span>
+                        <div>
+                            <cite>Carlos Andrade</cite>
+                            <span class="estrellas">★★★★★</span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonio">
+                    <p>"Viajamos en familia a la Amazonía y los niños aprendieron muchísimo de la comunidad local."</p>
+                    <footer>
+                        <span class="testimonio-inicial">L</span>
+                        <div>
+                            <cite>Lucía Morales</cite>
+                            <span class="estrellas">★★★★☆</span>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+        </section>
+        <!-- seccion de contactos -->
+        <section id="contactos" class="contactos">
+            <h2 class="titulo-seccion">Contáctanos</h2>
+            <p class="subtitulo-seccion">Planifica tu viaje con nuestros asesores.</p>
+
+            <address class="contenedor-contactos">
+                <div class="contacto-item">
+                    <img src="imagenes/iconos/ubicacion.svg" alt="Icono de ubicación">
+                    <h3>Ubicación</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Av.+Amazonas+y+Naciones+Unidas,+Quito" target="_blank" rel="noopener">
+                        Av. Amazonas y Naciones Unidas, Quito
+                    </a>
+                </div>
+
+                <div class="contacto-item">
+                    <img src="imagenes/iconos/correo.svg" alt="Icono de correo electrónico">
+                    <h3>Correo</h3>
+                    <a href="mailto:info@rutaverdeecuador.com">info@rutaverdeecuador.com</a>
+                </div>
+
+                <div class="contacto-item">
+                    <img src="imagenes/iconos/telefono.svg" alt="Icono de teléfono">
+                    <h3>Teléfono</h3>
+                    <a href="tel:+593991234567">+593 99 123 4567</a>
+                </div>
+
+                <div class="contacto-item">
+                    <img src="imagenes/iconos/horario.svg" alt="Icono de horario de atención">
+                    <h3>Horario</h3>
+                    <p>Lunes a sábado<br>08:00 – 18:00</p>
+                </div>
+            </address>
+        </section>
+
+    </main>
+
+    <!--  3.5 PIE DE PÁGINA (FOOTER) -->
+    <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <a href="#inicio" class="logo">Ruta<span>Verde</span></a>
+                <p>Agencia de viajes y turismo en Ecuador.</p>
+            </div>
+
+            <div class="pie-redes">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                    <img src="imagenes/iconos/facebook.svg" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <img src="imagenes/iconos/instagram.svg" alt="Instagram">
+                </a>
+                <a href="https://wa.me/593991234567" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <img src="imagenes/iconos/whatsapp.svg" alt="WhatsApp">
+                </a>
+            </div>
+        </div>
+        <p class="pie-derechos">&copy; 2026 Ruta Verde Ecuador. Todos los derechos reservados.</p>
+    </footer>
+
 </body>
 </html>
